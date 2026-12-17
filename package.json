@@ -1,0 +1,44 @@
+{
+  "name": "robots-txt-tester",
+  "version": "1.0.0",
+  "description": "Parse robots.txt and test whether a URL is allowed for a crawler \u2014 RFC 9309 matching (longest rule wins, * and $ wildcards).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --experimental-strip-types --no-warnings --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  },
+  "keywords": [
+    "robots.txt",
+    "seo",
+    "crawler",
+    "rfc9309",
+    "cli"
+  ],
+  "author": "Rahmat Ullah",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahmatanik/robots-txt-tester.git"
+  },
+  "bin": {
+    "robots-txt-tester": "./dist/cli.js"
+  }
+}
